@@ -989,9 +989,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 
 // ---------- Newsletter flotante ----------
-// Para recibir los correos, pega aquí la URL de tu formulario (Mailchimp, Brevo, Formspree, etc.).
-// Si queda vacío, se abre un correo a Terrené con la suscripción.
-const NEWSLETTER_URL = '';
+// Los correos se guardan en la planilla "Newsletter Terrené" (Google Sheets, cuenta hola@ainaestudio.cl)
+// mediante Apps Script. Si esta URL queda vacía, se abre un correo a Terrené con la suscripción.
+const NEWSLETTER_URL = 'https://script.google.com/macros/s/AKfycbygOfwHSIMzwMEL63mxSOIb5X0viCgH_BYnSs3E9bcUZxVtA7woTU2PtnHdY9XiPGhmWg/exec';
 (() => {
   const box = document.getElementById('nl'); if (!box) return;
   let closed = false;
@@ -1008,7 +1008,7 @@ const NEWSLETTER_URL = '';
     ev.preventDefault();
     const email = form.email.value.trim();
     if (NEWSLETTER_URL) {
-      try { await fetch(NEWSLETTER_URL, {method: 'POST', body: new FormData(form), mode: 'no-cors'}); } catch (e) {}
+      try { await fetch(NEWSLETTER_URL, {method: 'POST', mode: 'no-cors', body: new URLSearchParams({email, origen: form.id === 'nl-form' ? 'cuadro flotante' : 'pie de página'})}); } catch (e) {}
     } else {
       location.href = 'mailto:contacto.terrene@gmail.com?subject=' + encodeURIComponent('Suscripción newsletter') +
         '&body=' + encodeURIComponent('Quiero suscribirme al newsletter de Terrené: ' + email);
