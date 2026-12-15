@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terrené — Muebles de madera rescatada</title>
+<meta name="claude:search" content="Landing de Terrené, taller chileno de muebles hechos a pedido en madera rescatada. Muestra la colección de arrimos, mesas de centro, pisos, escaleras, banquetas, comedor, bar, velador y espejo, con fichas de cada pieza, condiciones de compra y contacto. Estilo editorial minimalista en blanco, negro y terracota.">
+<meta name="description" content="Terrené: muebles hechos a pedido en madera rescatada. Arrimos, mesas de centro, pisos, escaleras, banquetas, comedores y espejos. Cotiza el tuyo a medida.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;500&family=IBM+Plex+Mono:wght@300;400;600&family=Oswald:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <nav class="nav" id="nav">
+      <a href="#coleccion">Productos</a>
+      <a href="#condiciones">Cómo trabajamos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="hdr__logo" href="#top" aria-label="Terrené, inicio">
+      <img class="light" src="img/logo-white.png" alt="Terrené">
+      <img class="dark" src="img/logo-dark.png" alt="">
+    </a>
+    <div class="hdr__right">
+      <a class="btn" href="https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20un%20mueble." target="_blank" rel="noopener">Cotizar</a>
+    </div>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <picture>
+      <source media="(max-width:860px)" srcset="img/hero-mob.jpg">
+      <img class="hero__bg" src="img/hero-desk.jpg" alt="">
+    </picture>
+    <div class="hero__c">
+      <h1><img class="hero__logo" src="img/logo-white.png" alt="Terrené — Una veta, una historia"></h1>
+      <p class="hero__lead">Muebles hechos a pedido en madera rescatada. Piezas únicas e irrepetibles, con detalles que hablan de su origen.</p>
+      <div class="hero__cta">
+        <a class="btn btn--light" href="#coleccion">Ver productos</a>
+      </div>
+    </div>
+    <div class="wrap hero__foot" style="max-width:none">
+      <a class="hide-s" href="https://www.instagram.com/terrene__cl/" target="_blank" rel="noopener">@terrene__cl</a>
+      <a class="scrollcue" href="#coleccion"><i></i>Descubrir</a>
+      <span class="hide-s">Muebles de madera — Chile</span>
+    </div>
+  </section>
+
+  <section class="pillars">
+    <div class="wrap pillars__g">
+      <div class="pillar reveal"><b>01</b><div><h3>Madera rescatada</h3><p>Roble de demolición, durmientes, lenga y maderas nativas con historia.</p></div></div>
+      <div class="pillar reveal"><b>02</b><div><h3>Hecho a pedido</h3><p>Cada mueble se fabrica para ti; ninguna pieza es igual a otra.</p></div></div>
+      <div class="pillar reveal"><b>03</b><div><h3>A tu medida</h3><p>Todas las medidas son referenciales. ¡Cotiza el tuyo a medida!</p></div></div>
+    </div>
+  </section>
+
+  <!-- COLECCIÓN -->
+  <section class="coll" id="coleccion">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title">Productos<sup>[16]</sup></h2>
+        <p>Elige una categoría o recorre todas las piezas. Haz clic en un mueble para ver fotos, materialidad y medidas.</p>
+      </div>
+      <div class="coll__layout">
+        <aside class="side" aria-label="Filtrar por categoría">
+          <p class="side__label">Categorías</p>
+          <nav class="side__list">
+          <button class="side__item is-active" type="button" data-filter="all"><span>Todos</span><i>16</i></button>
+          <button class="side__item" type="button" data-filter="arrimo"><span>Arrimo</span><i>02</i></button>
+          <button class="side__item" type="button" data-filter="mesa"><span>Mesa de centro</span><i>03</i></button>
+          <button class="side__item" type="button" data-filter="piso"><span>Piso</span><i>02</i></button>
+          <button class="side__item" type="button" data-filter="escalera"><span>Escalera</span><i>02</i></button>
+          <button class="side__item" type="button" data-filter="banqueta"><span>Banqueta</span><i>03</i></button>
+          <button class="side__item" type="button" data-filter="comedor"><span>Comedor</span><i>01</i></button>
+          <button class="side__item" type="button" data-filter="bar"><span>Bar</span><i>01</i></button>
+          <button class="side__item" type="button" data-filter="velador"><span>Velador</span><i>01</i></button>
+          <button class="side__item" type="button" data-filter="espejo"><span>Espejo</span><i>01</i></button>
+          </nav>
+        </aside>
+        <div>
+      <div class="grid-wrap"><div class="grid" id="grid">
+      <article class="card reveal" data-cat="arrimo" data-idx="0">
+        <button class="card__btn" type="button" aria-label="Ver detalle de Arrimo Nalka">
+          <div class="card__media">
+            <img class="card__cut" src="img/cut/arrimo-nalka-n.webp" alt="Arrimo Nalka" loading="lazy">
+            <img class="card__img" data-n="arrimo-nalka-1.jpg" src="img/arrimo-nalka-1.jpg" alt="" loading="lazy" aria-hidden="true">
+            <span class="card__no">[01]</span>
+          </div>
+          <h3 class="card__name">Arrimo Nalka</h3>
+          <p class="card__sub">Madera nativa recuperada<span> (100 × 240 × 40 cm)</span></p>
+          <p class="card__cat">Arrimo / Terrené</p>
+          <p class="card__desc">El arrimo Nalka es una pieza simple y funcional, hecha en madera nativa con carácter único.</p>
+          <span class="card__more">Ver detalle +</span>
+        </button>
+        <script type="application/json" class="card__data">{"name": "Arrimo Nalka", "cat": "Arrimo", "mat": "Madera nativa recuperada", "dims": [100, 240, 40], "desc": ["El arrimo Nalka es una pieza simple y funcional, hecha en madera nativa con carácter único.", "Diseñada para traer el espíritu de la naturaleza a tu hogar."], "imgs": ["arrimo-nalka-1.jpg"], "wa": "https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20el/la%20Arrimo%20Nalka."}</script>
+      </article>
+      <article class="card reveal" data-cat="arrimo" data-idx="1">
+        <button class="card__btn" type="button" aria-label="Ver detalle de Arrimo Hera">
+          <div class="card__media">
+            <img class="card__cut" src="img/cut/arrimo-hera-n.webp" alt="Arrimo Hera" loading="lazy">
+            <img class="card__img" data-n="arrimo-hera-1.jpg" src="img/arrimo-hera-1.jpg" alt="" loading="lazy" aria-hidden="true">
+            <span class="card__no">[02]</span>
+          </div>
+          <h3 class="card__name">Arrimo Hera</h3>
+          <p class="card__sub">Roble demolición<span> (A medida)</span></p>
+          <p class="card__cat">Arrimo / Terrené</p>
+          <p class="card__desc">Con un diseño minimalista y fabricado en roble, el Arrimo Hera combina funcionalidad y elegancia.</p>
+          <span class="card__more">Ver detalle +</span>
+        </button>
+        <script type="application/json" class="card__data">{"name": "Arrimo Hera", "cat": "Arrimo", "mat": "Roble demolición", "dims": null, "desc": ["Con un diseño minimalista y fabricado en roble, el Arrimo Hera combina funcionalidad y elegancia.", "Su presencia sobria aporta calidez y personalidad, adaptándose con naturalidad a cualquier espacio de tu casa."], "imgs": ["arrimo-hera-1.jpg"], "wa": "https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20el/la%20Arrimo%20Hera."}</script>
+      </article>
+      <article class="card reveal" data-cat="mesa" data-idx="2">
+        <button class="card__btn" type="button" aria-label="Ver detalle de Mesa de Centro Kala">
+          <div class="card__media">
+            <img class="card__cut" src="img/cut/mesa-kala-n.webp" alt="Mesa de Centro Kala" loading="lazy">
+            <img class="card__img" data-n="mesa-kala-1.jpg" src="img/mesa-kala-1.jpg" alt="" loading="lazy" aria-hidden="true">
+            <span class="card__no">[03]</span>
+          </div>
+          <h3 class="card__name">Mesa de Centro Kala</h3>
+          <p class="card__sub">Roble demolición<span> (45 × 70 × 140 cm)</span></p>
+          <p class="card__cat">Mesa de centro / Terrené</p>
+          <p class="card__desc">La Mesa de Centro Kala está hecha con roble de demolición, destacando sus vetas y textura natural, aportando calidez y presencia en cualquier espacio.</p>
+          <span class="card__more">Ver detalle +</span>
+        </button>
+        <script type="application/json" class="card__data">{"name": "Mesa de Centro Kala", "cat": "Mesa de centro", "mat": "Roble demolición", "dims": [45, 70, 140], "desc": ["La Mesa de Centro Kala está hecha con roble de demolición, destacando sus vetas y textura natural, aportando calidez y presencia en cualquier espacio."], "imgs": ["mesa-kala-1.jpg"], "wa": "https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20el/la%20Mesa%20de%20Centro%20Kala."}</script>
+      </article>
+      <article class="card reveal" data-cat="mesa" data-idx="3">
+        <button class="card__btn" type="button" aria-label="Ver detalle de Mesa de Centro Talín">
+          <div class="card__media">
+            <img class="card__cut" src="img/cut/mesa-talin-n.webp" alt="Mesa de Centro Talín" loading="lazy">
+            <img class="card__img" data-n="mesa-talin-1.jpg" src="img/mesa-talin-1.jpg" alt="" loading="lazy" aria-hidden="true">
+            <span class="card__no">[04]</span>
+          </div>
+          <h3 class="card__name">Mesa de Centro Talín</h3>
+          <p class="card__sub">Lenga<span> (45 × 70 × 120 cm)</span></p>
+          <p class="card__cat">Mesa de centro / Terrené</p>
+          <p class="card__desc">La Mesa de Centro Talín, hecha en madera de lenga, combina solidez y diseño en una forma que aporta carácter y calidez a cualquier espacio de reunión.</p>
+          <span class="card__more">Ver detalle +</span>
+        </button>
+        <script type="application/json" class="card__data">{"name": "Mesa de Centro Talín", "cat": "Mesa de centro", "mat": "Lenga", "dims": [45, 70, 120], "desc": ["La Mesa de Centro Talín, hecha en madera de lenga, combina solidez y diseño en una forma que aporta carácter y calidez a cualquier espacio de reunión."], "imgs": ["mesa-talin-1.jpg"], "wa": "https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20el/la%20Mesa%20de%20Centro%20Tal%C3%ADn."}</script>
+      </article>
+      <article class="card reveal" data-cat="mesa" data-idx="4">
+        <button class="card__btn" type="button" aria-label="Ver detalle de Mesa de Centro Alen">
+          <div class="card__media">
+            <img class="card__cut" src="img/cut/mesa-alen-n.webp" alt="Mesa de Centro Alen" loading="lazy">
+            <img class="card__img" data-n="mesa-alen-1.jpg" src="img/mesa-alen-1.jpg" alt="" loading="lazy" aria-hidden="true">
+            <span class="card__no">[05]</span>
+          </div>
+          <h3 class="card__name">Mesa de Centro Alen</h3>
+          <p class="card__sub">Roble demolición<span> (43 × 90 × 90 cm)</span></p>
+          <p class="card__cat">Mesa de centro / Terrené</p>
+          <p class="card__desc">La Mesa de Centro Alen, fabricada en roble, combina solidez y diseño en una propuesta versátil y funcional.</p>
+          <span class="card__more">Ver detalle +</span>
+        </button>
+        <script type="application/json" class="card__data">{"name": "Mesa de Centro Alen", "cat": "Mesa de centro", "mat": "Roble demolición", "dims": [43, 90, 90], "desc": ["La Mesa de Centro Alen, fabricada en roble, combina solidez y diseño en una propuesta versátil y funcional.", "Compuesta por dos mesas que se integran de forma orgánica, permite adaptarse al espacio, aportando carácter y calidez a cualquier living."], "imgs": ["mesa-alen-1.jpg"], "wa": "https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20el/la%20Mesa%20de%20Centro%20Alen."}</script>
+      </article>
+      <article class="card reveal" data-cat="piso" data-idx="5">
+        <button class="card__btn" type="button" aria-label="Ver detalle de Pisos Nalka">
+          <div class="card__media">
+            <img class="card__cut" src="img/cut/pisos-nalka-n.webp" alt="Pisos Nalka" loading="lazy">
+            <img class="card__img" data-n="pisos-nalka-1.jpg" src="img/pisos-nalka-1.jpg" alt="" loading="lazy" aria-hidden="true">
+            <span class="card__no">[06]</span>
+          </div>
+          <h3 class="card__name">Pisos Nalka</h3>
+          <p class="card__sub">Roble demolición<span> (38 × 40 × 30 cm)</span></p>
+          <p class="card__cat">Piso / Terrené</p>
+          <p class="card__desc">Los Pisos Nalka, trabajados en roble, destacan por su simpleza y funcionalidad, resaltando su carácter y calidez.</p>
+          <span class="card__more">Ver detalle +</span>
+        </button>
+        <script type="application/json" class="card__data">{"name": "Pisos Nalka", "cat": "Piso", "mat": "Roble demolición", "dims": [38, 40, 30], "desc": ["Los Pisos Nalka, trabajados en roble, destacan por su simpleza y funcionalidad, resaltando su carácter y calidez."], "imgs": ["pisos-nalka-1.jpg"], "wa": "https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20el/la%20Pisos%20Nalka."}</script>
+      </article>
+      <article class="card reveal" data-cat="piso" data-idx="6">
+        <button class="card__btn" type="button" aria-label="Ver detalle de Pisos Runa">
+          <div class="card__media">
+            <img class="card__cut" src="img/cut/pisos-runa-n.webp" alt="Pisos Runa" loading="lazy">
+            <img class="card__img" data-n="pisos-runa-1.jpg" src="img/pisos-runa-1.jpg" alt="" loading="lazy" aria-hidden="true">
+            <span class="card__no">[07]</span>
+          </div>
+          <h3 class="card__name">Pisos Runa</h3>
+          <p class="card__sub">Lenga<span> (40 × 35 × 45 cm)</span></p>
+          <p class="card__cat">Piso / Terrené</p>
+          <p class="card__desc">Los Pisos Runa destacan por su simpleza y carácter, trabajados en lenga y terminados en negro para resaltar su forma y presencia.</p>
+          <span class="card__more">Ver detalle +</span>
+        </button>
+        <script type="application/json" class="card__data">{"name": "Pisos Runa", "cat": "Piso", "mat": "Lenga", "dims": [40, 35, 45], "desc": ["Los Pisos Runa destacan por su simpleza y carácter, trabajados en lenga y terminados en negro para resaltar su forma y presencia.", "Una pieza versátil que combina funcionalidad y diseño, pensada para integrarse con naturalidad en distintos espacios."], "imgs": ["pisos-runa-1.jpg"], "wa": "https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20el/la%20Pisos%20Runa."}</script>
+      </article>
+      <article class="card reveal" data-cat="escalera" data-idx="7">
+        <button class="card__btn" type="button" aria-label="Ver detalle de Escalera Mola">
+          <div class="card__media">
+            <img class="card__cut" src="img/cut/escalera-mola-n.webp" alt="Escalera Mola" loading="lazy">
+            <img class="card__img" data-n="escalera-mola-1.jpg" src="img/escalera-mola-1.jpg" alt="" loading="lazy" aria-hidden="true">
+            <span class="card__no">[08]</span>
+          </div>
+          <h3 class="card__name">Escalera Mola</h3>
+          <p class="card__sub">Pino<span> (150 × 45 × 3 cm)</span></p>
+          <p class="card__cat">Escalera / Terrené</p>
+          <p class="card__desc">La Escalera Mola está hecha en madera nativa, destacando sus vetas naturales y su esencia simple.</p>
+          <span class="card__more">Ver detalle +</span>
+        </button>
+        <script type="application/json" class="card__data">{"name": "Escalera Mola", "cat": "Escalera", "mat": "Pino", "dims": [150, 45, 3], "desc": ["La Escalera Mola está hecha en madera nativa, destacando sus vetas naturales y su esencia simple."], "imgs": ["escalera-mola-1.jpg"], "wa": "https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20el/la%20Escalera%20Mola."}</script>
+      </article>
+      <article class="card reveal" data-cat="escalera" data-idx="8">
+        <button class="card__btn" type="button" aria-label="Ver detalle de Escalera Vira">
+          <div class="card__media">
+            <img class="card__cut" src="img/cut/escalera-vira-n.webp" alt="Escalera Vira" loading="lazy">
+            <img class="card__img" data-n="escalera-vira-1.jpg" src="img/escalera-vira-1.jpg" alt="" loading="lazy" aria-hidden="true">
+            <span class="card__no">[09]</span>
+          </div>
+          <h3 class="card__name">Escalera Vira</h3>
+          <p class="card__sub">Lenga<span> (150 × 45 × 3 cm)</span></p>
+          <p class="card__cat">Escalera / Terrené</p>
+          <p class="card__desc">La Escalera Vira combina funcionalidad y diseño en una pieza versátil, trabajada en pino y terminada en negro para suavizar su rusticidad y aportar elegancia.</p>
+          <span class="card__more">Ver detalle +</span>
+        </button>
+        <script type="application/json" class="card__data">{"name": "Escalera Vira", "cat": "Escalera", "mat": "Lenga", "dims": [150, 45, 3], "desc": ["La Escalera Vira combina funcionalidad y diseño en una pieza versátil, trabajada en pino y terminada en negro para suavizar su rusticidad y aportar elegancia."], "imgs": ["escalera-vira-1.jpg"], "wa": "https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20el/la%20Escalera%20Vira."}</script>
+      </article>
+      <article class="card reveal" data-cat="banqueta" data-idx="9">
+        <button class="card__btn" type="button" aria-label="Ver detalle de Banqueta Lena">
+          <div class="card__media">
+            <img class="card__cut" src="img/cut/banqueta-lena-n.webp" alt="Banqueta Lena" loading="lazy">
+            <img class="card__img" data-n="banqueta-lena-1.jpg" src="img/banqueta-lena-1.jpg" alt="" loading="lazy" aria-hidden="true">
+            <span class="card__no">[10]</span>
+          </div>
+          <h3 class="card__name">Banqueta Lena</h3>
+          <p class="card__sub">Roble demolición<span> (45 × 25 × 160 cm)</span></p>
+          <p class="card__cat">Banqueta / Terrené</p>
+          <p class="card__desc">La Banqueta Lena está trabajada en roble de demolición, una madera que conserva su historia en cada veta y marca.</p>
+          <span class="card__more">Ver detalle +</span>
+        </button>
+        <script type="application/json" class="card__data">{"name": "Banqueta Lena", "cat": "Banqueta", "mat": "Roble demolición", "dims": [45, 25, 160], "desc": ["La Banqueta Lena está trabajada en roble de demolición, una madera que conserva su historia en cada veta y marca.", "Su diseño simple y sólido realza la materialidad, dando vida a una pieza auténtica que aporta carácter y calidez a cualquier espacio."], "imgs": ["banqueta-lena-1.jpg"], "wa": "https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20el/la%20Banqueta%20Lena."}</script>
+      </article>
+      <article class="card reveal" data-cat="banqueta" data-idx="10">
+        <button class="card__btn" type="button" aria-label="Ver detalle de Banqueta Nura">
+          <div class="card__media">
+            <img class="card__cut" src="img/cut/banqueta-nura-n.webp" alt="Banqueta Nura" loading="lazy">
+            <img class="card__img" data-n="banqueta-nura-1.jpg" src="img/banqueta-nura-1.jpg" alt="" loading="lazy" aria-hidden="true">
+            <span class="card__no">[11]</span>
+          </div>
+          <h3 class="card__name">Banqueta Nura</h3>
+          <p class="card__sub">Durmiente de roble<span> (40 × 20 × 160 cm)</span></p>
+          <p class="card__cat">Banqueta / Terrené</p>
+          <p class="card__desc">La Banqueta Nura, hecha en roble de durmiente, combina solidez y carácter en una pieza única.</p>
+          <span class="card__more">Ver detalle +</span>
+        </button>
+        <script type="application/json" class="card__data">{"name": "Banqueta Nura", "cat": "Banqueta", "mat": "Durmiente de roble", "dims": [40, 20, 160], "desc": ["La Banqueta Nura, hecha en roble de durmiente, combina solidez y carácter en una pieza única."], "imgs": ["banqueta-nura-1.jpg"], "wa": "https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20el/la%20Banqueta%20Nura."}</script>
+      </article>
+      <article class="card reveal" data-cat="banqueta" data-idx="11">
+        <button class="card__btn" type="button" aria-label="Ver detalle de Banqueta Vena">
+          <div class="card__media">
+            <img class="card__cut" src="img/cut/banqueta-vena-n.webp" alt="Banqueta Vena" loading="lazy">
+            <img class="card__img" data-n="banqueta-vena-1.jpg" src="img/banqueta-vena-1.jpg" alt="" loading="lazy" aria-hidden="true">
+            <span class="card__no">[12]</span>
+          </div>
+          <h3 class="card__name">Banqueta Vena</h3>
+          <p class="card__sub">Roble de demolición<span> (42 × 22 × 90 cm)</span></p>
+          <p class="card__cat">Banqueta / Terrené</p>
+          <p class="card__desc">La Banqueta Vena tiene un carácter e historia únicos, trabajada en roble de demolición.</p>
+          <span class="card__more">Ver detalle +</span>
+        </button>
+        <script type="application/json" class="card__data">{"name": "Banqueta Vena", "cat": "Banqueta", "mat": "Roble de demolición", "dims": [42, 22, 90], "desc": ["La Banqueta Vena tiene un carácter e historia únicos, trabajada en roble de demolición.", "Una madera que ha vivido el paso del tiempo, conservando sus vetas, marcas y esencia original, dando vida a una pieza auténtica y llena de carácter."], "imgs": ["banqueta-vena-1.jpg"], "wa": "https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20el/la%20Banqueta%20Vena."}</script>
+      </article>
+      <article class="card reveal" data-cat="comedor" data-idx="12">
+        <button class="card__btn" type="button" aria-label="Ver detalle de Comedor Sora">
+          <div class="card__media">
+            <img class="card__cut" src="img/cut/comedor-sora-n.webp" alt="Comedor Sora" loading="lazy">
+            <img class="card__img" data-n="comedor-sora-1.jpg" src="img/comedor-sora-1.jpg" alt="" loading="lazy" aria-hidden="true">
+            <span class="card__no">[13]</span>
+          </div>
+          <h3 class="card__name">Comedor Sora</h3>
+          <p class="card__sub">Roble de demolición<span> (75 × 90 × 180 cm)</span></p>
+          <p class="card__cat">Comedor / Terrené</p>
+          <p class="card__desc">El Comedor Sora está hecho en madera nativa, rescatando su textura original y convirtiéndola en el punto de encuentro del espacio.</p>
+          <span class="card__more">Ver detalle +</span>
+        </button>
+        <script type="application/json" class="card__data">{"name": "Comedor Sora", "cat": "Comedor", "mat": "Roble de demolición", "dims": [75, 90, 180], "desc": ["El Comedor Sora está hecho en madera nativa, rescatando su textura original y convirtiéndola en el punto de encuentro del espacio."], "imgs": ["comedor-sora-1.jpg"], "wa": "https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20el/la%20Comedor%20Sora."}</script>
+      </article>
+      <article class="card reveal" data-cat="bar" data-idx="13">
+        <button class="card__btn" type="button" aria-label="Ver detalle de Bar Bali">
+          <div class="card__media">
+            <img class="card__cut" src="img/cut/bar-bali-n.webp" alt="Bar Bali" loading="lazy">
+            <img class="card__img" data-n="bar-bali-1.jpg" src="img/bar-bali-1.jpg" alt="" loading="lazy" aria-hidden="true">
+            <span class="card__no">[14]</span>
+          </div>
+          <h3 class="card__name">Bar Bali</h3>
+          <p class="card__sub">Roble demolición<span> (A medida)</span></p>
+          <p class="card__cat">Bar / Terrené</p>
+          <p class="card__desc">Diseñado para convertirse en el protagonista de tu living, nuestro buffet bar combina la nobleza del roble con una estética atemporal y funcional.</p>
+          <span class="card__more">Ver detalle +</span>
+        </button>
+        <script type="application/json" class="card__data">{"name": "Bar Bali", "cat": "Bar", "mat": "Roble demolición", "dims": null, "desc": ["Diseñado para convertirse en el protagonista de tu living, nuestro buffet bar combina la nobleza del roble con una estética atemporal y funcional."], "imgs": ["bar-bali-1.jpg"], "wa": "https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20el/la%20Bar%20Bali."}</script>
+      </article>
+      <article class="card reveal" data-cat="velador" data-idx="14">
+        <button class="card__btn" type="button" aria-label="Ver detalle de Velador Varo">
+          <div class="card__media">
+            <img class="card__cut" src="img/cut/velador-varo-n.webp" alt="Velador Varo" loading="lazy">
+            <img class="card__img" data-n="velador-varo-1.jpg" src="img/velador-varo-1.jpg" alt="" loading="lazy" aria-hidden="true">
+            <span class="card__no">[15]</span>
+          </div>
+          <h3 class="card__name">Velador Varo</h3>
+          <p class="card__sub">Pino<span> (A medida)</span></p>
+          <p class="card__cat">Velador / Terrené</p>
+          <p class="card__desc">El Velador Varo está fabricado en madera nativa, destacando por su diseño funcional y atemporal.</p>
+          <span class="card__more">Ver detalle +</span>
+        </button>
+        <script type="application/json" class="card__data">{"name": "Velador Varo", "cat": "Velador", "mat": "Pino", "dims": null, "desc": ["El Velador Varo está fabricado en madera nativa, destacando por su diseño funcional y atemporal.", "Sus vetas naturales, terminaciones artesanales y amplios cajones lo convierten en una pieza práctica y elegante para cualquier dormitorio."], "imgs": ["velador-varo-1.jpg"], "wa": "https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20el/la%20Velador%20Varo."}</script>
+      </article>
+      <article class="card reveal" data-cat="espejo" data-idx="15">
+        <button class="card__btn" type="button" aria-label="Ver detalle de Espejo Nola">
+          <div class="card__media">
+            <img class="card__cut" src="img/cut/espejo-nola-n.webp" alt="Espejo Nola" loading="lazy">
+            <img class="card__img" data-n="espejo-nola-1.jpg" src="img/espejo-nola-1.jpg" alt="" loading="lazy" aria-hidden="true">
+            <span class="card__no">[16]</span>
+          </div>
+          <h3 class="card__name">Espejo Nola</h3>
+          <p class="card__sub">Roble de demolición<span> (200 × 90 × 4 cm)</span></p>
+          <p class="card__cat">Espejo / Terrené</p>
+          <p class="card__desc">El Espejo Nola está trabajado en roble de demolición, rescatando maderas con historia y carácter único desde Valparaíso.</p>
+          <span class="card__more">Ver detalle +</span>
+        </button>
+        <script type="application/json" class="card__data">{"name": "Espejo Nola", "cat": "Espejo", "mat": "Roble de demolición", "dims": [200, 90, 4], "desc": ["El Espejo Nola está trabajado en roble de demolición, rescatando maderas con historia y carácter único desde Valparaíso.", "Cada marco conserva sus vetas y marcas originales, reflejo del paso del tiempo, dando vida a una pieza auténtica y atemporal."], "imgs": ["espejo-nola-1.jpg"], "wa": "https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20el/la%20Espejo%20Nola."}</script>
+      </article>
+      </div></div>
+        </div>
+      </div>
+      <div class="note">
+        <span>* Medidas referenciales. Todas nuestras piezas se pueden fabricar a medida.</span>
+        <a class="btn btn--solid" href="https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20un%20mueble." target="_blank" rel="noopener">¡Cotiza el tuyo a medida!</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANDA: carrusel de piezas -->
+  <section class="band" aria-label="Piezas Terrené">
+    <div class="marquee" id="marquee">
+      <div class="marquee__track" id="marquee-track">
+        <button class="mq" type="button" tabindex="-1" aria-label="Mesa de madera"><img src="img/cut/mq-mesa.webp" alt="Mesa de madera"></button>
+        <button class="mq" type="button" data-idx="13" aria-label="Bar Bali"><img src="img/cut/mq-bar.webp" alt="Bar Bali"></button>
+        <button class="mq" type="button" data-idx="9" aria-label="Banqueta Lena"><img src="img/cut/mq-banqueta.webp" alt="Banqueta Lena"></button>
+        <button class="mq" type="button" data-idx="12" aria-label="Comedor Sora"><img src="img/cut/mq-comedor.webp" alt="Comedor Sora"></button>
+        <button class="mq" type="button" data-idx="14" aria-label="Velador Varo"><img src="img/cut/mq-velador.webp" alt="Velador Varo"></button>
+      </div>
+    </div>
+    <div class="wrap band__c">
+      <h2 class="reveal">Habitar lo simple, lo duradero<br>y lo hecho a mano.</h2>
+      <a class="btn reveal" href="#contacto">Hablemos</a>
+    </div>
+  </section>
+
+  <!-- CONDICIONES -->
+  <section class="conds" id="condiciones">
+    <div class="wrap conds__g">
+      <div class="reveal">
+        <span class="asterisk"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="currentColor"><rect x="41" y="4" width="18" height="92"/><rect x="41" y="4" width="18" height="92" transform="rotate(60 50 50)"/><rect x="41" y="4" width="18" height="92" transform="rotate(-60 50 50)"/></g></svg></span>
+        <h2 class="sec-title">Cómo<br>trabajamos</h2>
+        <p class="conds__intro">Cada mueble Terrené se fabrica a pedido. Estas son las condiciones para encargar el tuyo.</p>
+        <p class="manifesto" aria-label="Manifiesto Terrené">Cada madera viene de un lugar que ya fue algo antes. Una casa, un galpón, un taller, una vida en movimiento. Maderas que cargan marcas, vetas, cicatrices y que no buscan esconderlas, sino honrarlas. En Terrené creemos que los espacios también sienten. Que un mueble no solo sostiene cuerpos u objetos, sino momentos, rutinas, pausas, conversaciones largas y silencios necesarios. Terrené es materia con memoria. Es diseño que conecta con la tierra, con el origen, con lo esencial.</p>
+        <div class="conds__fig"><img src="img/conds.jpg" alt="" loading="lazy"></div>
+      </div>
+      <div>
+          <details class="cond reveal" id="cond-1" open>
+            <summary><span class="cond__n">01</span><span class="cond__t">Pago</span><span class="cond__i" aria-hidden="true"></span></summary>
+            <div class="cond__b"><p>Para iniciar la fabricación del mueble, se requiere el pago del 50% del valor total como anticipo. El 50% restante deberá ser pagado previo a la entrega o despacho del producto.</p></div>
+          </details>
+          <details class="cond reveal" id="cond-2">
+            <summary><span class="cond__n">02</span><span class="cond__t">Fabricación</span><span class="cond__i" aria-hidden="true"></span></summary>
+            <div class="cond__b"><p>Todos los muebles Terrené son fabricados a pedido, por lo que no se realizan devoluciones ni reembolsos una vez iniciada la producción.</p></div>
+          </details>
+          <details class="cond reveal" id="cond-3">
+            <summary><span class="cond__n">03</span><span class="cond__t">Plazos de entrega</span><span class="cond__i" aria-hidden="true"></span></summary>
+            <div class="cond__b"><p>Los plazos de fabricación se conversan previamente.</p></div>
+          </details>
+          <details class="cond reveal" id="cond-4">
+            <summary><span class="cond__n">04</span><span class="cond__t">Envío</span><span class="cond__i" aria-hidden="true"></span></summary>
+            <div class="cond__b"><p>El costo de envío no está incluido en el valor del mueble y será cotizado y pagado por separado una vez que el mueble esté terminado.</p></div>
+          </details>
+          <details class="cond reveal" id="cond-5">
+            <summary><span class="cond__n">05</span><span class="cond__t">Producto</span><span class="cond__i" aria-hidden="true"></span></summary>
+            <div class="cond__b"><p>Es responsabilidad del cliente revisar el mueble al momento de la entrega. Cualquier observación debe realizarse en ese instante.</p><p>Terrené no se hace responsable por daños ocasionados por terceros, mal uso, golpes, manipulación indebida, traslado posterior a la entrega, ni por condiciones externas ajenas a la fabricación (daños de origen humano o accidental).</p><p>Al tratarse de madera natural, el cliente acepta que pueden existir variaciones de tono, veta, textura y nudos, propias del material, las cuales no constituyen fallas ni defectos.</p><p>Cualquier modificación solicitada una vez iniciada la fabricación puede implicar costos adicionales y extensión de plazos.</p></div>
+          </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr" id="contacto">
+  <div class="wrap">
+    <div class="ft__head">
+      <h2 class="ft__title">Contacto</h2>
+      <a class="ft__arrow" href="https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20un%20mueble." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+        <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="square"><path d="M10 10L68 68M70 26V70H26"/></svg>
+      </a>
+    </div>
+    <div class="ft__body">
+      <figure class="ft__img"><img src="img/arrimo-nalka-3.jpg" alt="Detalle de veta de madera rescatada" loading="lazy"></figure>
+      <div class="ft__main">
+        <div class="ft__rows">
+          <a href="https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20un%20mueble." target="_blank" rel="noopener"><span>WhatsApp</span><strong>+56 9 9826 0047</strong></a>
+          <a href="mailto:contacto.terrene@gmail.com"><span>Correo</span><strong>contacto.terrene@gmail.com</strong></a>
+          <a href="https://www.instagram.com/terrene__cl/" target="_blank" rel="noopener"><span>Instagram</span><strong>@terrene__cl</strong></a>
+        </div>
+        <div class="ftr__nl">
+          <div>
+            <p class="ftr__nl-label">Newsletter</p>
+            <h3>Piezas nuevas, primero para ti.</h3>
+          </div>
+          <form class="ftr__form js-nl">
+            <input type="email" name="email" required placeholder="tu@correo.com" aria-label="Correo electrónico">
+            <button type="submit">Suscribir</button>
+          </form>
+          <p class="ftr__ok">Gracias por suscribirte. Pronto tendrás noticias de Terrené.</p>
+        </div>
+        <div class="ft__links">
+          <ul>
+            <li class="ft__lh">Políticas</li>
+            <li><a href="#politicas" data-policy="compra">/ Políticas de compra</a></li>
+            <li><a href="#politicas" data-policy="envio">/ Políticas de envío</a></li>
+            <li><a href="#politicas" data-policy="devolucion">/ Políticas de devolución</a></li>
+            <li><a href="#politicas" data-policy="plazos">/ Plazos de entrega</a></li>
+            <li><a href="#politicas" data-policy="garantia">/ Garantía y cuidado</a></li>
+          </ul>
+          <ul>
+            <li class="ft__lh">Terrené</li>
+            <li><a href="#coleccion">/ Productos</a></li>
+            <li><a href="#condiciones">/ Cómo trabajamos</a></li>
+            <li><a href="https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20un%20mueble." target="_blank" rel="noopener">/ Cotizar a medida</a></li>
+          </ul>
+          <ul>
+            <li class="ft__lh">Síguenos</li>
+            <li><a href="https://www.instagram.com/terrene__cl/" target="_blank" rel="noopener">/ Instagram</a></li>
+            <li><a href="https://wa.me/56998260047?text=Hola%20Terren%C3%A9%2C%20me%20gustar%C3%ADa%20cotizar%20un%20mueble." target="_blank" rel="noopener">/ WhatsApp</a></li>
+          </ul>
+          <div class="ft__end">
+            <img class="ft__logo" src="img/logo-white.png" alt="Terrené — Una veta, una historia" loading="lazy">
+            <span class="ft__tag">Una veta<br>una historia<br>terrene.cl</span>
+            <span>©2026 · Hecho a pedido en Chile</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<aside class="nl" id="nl" aria-label="Newsletter">
+  <button class="nl__close" id="nl-close" type="button" aria-label="Cerrar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 1l14 14M15 1L1 15"/></svg></button>
+  <p class="nl__label">Newsletter</p>
+  <h3>Piezas nuevas, primero para ti.</h3>
+  <p>Recibe novedades, piezas únicas y procesos del taller. Sin spam.</p>
+  <form id="nl-form" class="js-nl">
+    <input type="email" name="email" required placeholder="tu@correo.com" aria-label="Correo electrónico">
+    <button type="submit">Suscribir</button>
+  </form>
+  <p class="nl__ok">Gracias por suscribirte. Pronto tendrás noticias de Terrené.</p>
+</aside>
+
+
+<div class="pol" id="pol" role="dialog" aria-modal="true" aria-labelledby="pol-title" hidden>
+  <button class="pol__x" id="pol-x" type="button" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"><path d="M3 3l18 18M21 3L3 21"/></svg></button>
+  <div class="pol__in">
+    <p class="pol__label">Políticas Terrené</p>
+    <h2 class="pol__title" id="pol-title"></h2>
+    <p class="pol__intro" id="pol-intro"></p>
+    <div class="pol__list" id="pol-list"></div>
+    <nav class="pol__nav" id="pol-nav" aria-label="Otras políticas"></nav>
+    <p class="pol__foot">¿Dudas? Escríbenos a contacto.terrene@gmail.com o al +56 9 9826 0047.</p>
+  </div>
+</div>
+
+<dialog class="modal" id="modal" aria-labelledby="m-name">
+  <div class="m">
+    <div class="m__gal">
+      <div class="m__main"><img id="m-img" src="" alt=""></div>
+      <div class="m__thumbs" id="m-thumbs"></div>
+    </div>
+    <div class="m__info">
+      <button class="m__close" id="m-close" type="button" aria-label="Cerrar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="M1 1l14 14M15 1L1 15"/></svg></button>
+      <p class="eyebrow" id="m-cat"></p>
+      <h2 class="m__bar" id="m-name"></h2>
+      <div class="m__desc" id="m-desc"></div>
+      <dl class="spec">
+        <div class="spec__row"><dt>Materialidad</dt><dd id="m-mat"></dd></div>
+      </dl>
+      <p class="spec__h">Medidas <em>*referenciales*</em></p>
+      <dl class="spec" id="m-dims"></dl>
+      <p class="m__quote">¡Cotiza el tuyo a medida!</p>
+      <div class="m__cta">
+        <a class="btn btn--solid" id="m-wa" href="#" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+        <a class="btn" id="m-mail" href="#">Cotizar por correo</a>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script src="js/main.js"></script>
+</body>
+</html>

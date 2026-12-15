@@ -1,0 +1,11 @@
+TERRENÉ — Página web
+
+index.html          Página principal (abre este archivo en el navegador)
+css/styles.css      Estilos (colores, tipografías, diseño)
+js/main.js          Funciones (filtros, fichas de producto, carrusel, políticas, newsletter)
+img/                Imágenes de la web (img/cut = productos sin fondo)
+Terrene-landing-un-solo-archivo.html   Versión todo-en-uno, con imágenes incluidas (para enviar o revisar)
+
+Para subirla a un hosting: sube index.html junto con las carpetas css, js e img, manteniendo la misma estructura.
+Newsletter: pega la URL de tu servicio (Mailchimp, Brevo, Formspree…) en NEWSLETTER_URL dentro de js/main.js.
+Tipografías: Oswald, Roboto Condensed e IBM Plex Mono (Google Fonts, se cargan con internet).
