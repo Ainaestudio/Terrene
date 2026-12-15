@@ -49,6 +49,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @keyframes heroZoom{to{transform:scale(1)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(36,36,36,.35),rgba(36,36,36,.15) 40%,rgba(36,36,36,.7))}
 .hero__stamp{position:absolute;right:0;top:96px;height:min(46vh,380px);opacity:.75;z-index:2}
+.hero picture{position:absolute;inset:0}
 .hero__c{position:relative;z-index:2;text-align:center;padding:0 var(--pad)}
 .hero__kicker{font-size:11px;letter-spacing:.5em;text-transform:uppercase;opacity:.8;margin-bottom:32px}
 .hero__logo{width:min(560px,80vw);margin:0 auto}
@@ -348,7 +349,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   .m{grid-template-columns:1fr;overflow:auto}
   .m__main img{max-height:60vh}
   .hero__stamp{height:180px;top:84px;opacity:.5}
-  .hero picture{position:absolute;inset:0}
   .hero__c{display:flex;flex-direction:column;align-items:center;text-align:center;width:100%}
   .hero__logo{display:block;margin:0 auto}
   .scrollcue{flex-direction:column;gap:8px}
